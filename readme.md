@@ -19,7 +19,7 @@ I like understanding how systems work and replacing manual steps with automation
 - 🛠 **IaC & CI/CD:** Terraform, Ansible, GitHub Actions, Jenkins
 - 📦 **Containers & Orchestration:** Docker, Kubernetes, Helm
 - 🔄 **GitOps:** ArgoCD
-- 📊 **Observability:** Prometheus, Grafana, Loki, Promtail
+- 📊 **Observability:** Prometheus, Grafana, Loki
 - 🐧 **Systems & Scripting:** Linux, Bash, Python
 
 > "Automate the boring parts, monitor everything else."
@@ -49,17 +49,16 @@ I like understanding how systems work and replacing manual steps with automation
 ## 🌱 Currently
 
 - ☸️ **Kubernetes:** Exploring cluster architecture, workloads, networking, and troubleshooting.
-- 📊 **Monitoring & Observability:** Building hands-on monitoring and logging setups with Prometheus, Grafana, Loki, and Promtail.
 - 🔄 **GitOps & Helm:** Practicing declarative deployments, Helm chart management, and application delivery using ArgoCD.
 - 🐧 **Linux & Automation:** Strengthening Linux administration, Bash scripting, and infrastructure troubleshooting.
 - 🤖 **AI-Assisted Engineering:** Using AI tools to support technical research, troubleshooting, and development workflows.
 
 ---
 
-<!-- <div align="center">
+ <div align="center">
 
 ### ⚡ Build. Automate. Deploy. Observe. Repeat.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%"/>
 
-</div> -->
+</div> 
