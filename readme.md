@@ -55,10 +55,10 @@ I like understanding how systems work and replacing manual steps with automation
 
 ---
 
- <div align="center">
+<!-- <div align="center">
 
 ### ⚡ Build. Automate. Deploy. Observe. Repeat.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%"/>
 
-</div> 
+</div> -->
