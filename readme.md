@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="assets/github-banner.png" alt="Irfan Ali — DevOps & Cloud Engineer" width="100%"/>
 
@@ -10,10 +10,9 @@
 
 ## 🚀 About Me
 
-Hi, I'm Irfan, a final-year Computer Science student learning DevOps and cloud engineering by building projects.
+Hi, I'm Irfan, a DevOps and Cloud Engineer who builds automated, reliable, and observable infrastructure.
 
-I like understanding how systems work and replacing manual steps with automation. I'm looking for junior DevOps, Cloud, or Platform Engineering roles.
-
+I design systems with a clear understanding of how they work, and turn manual operations into repeatable, version-controlled workflows. I'm open to DevOps, Cloud, and Platform Engineering opportunities.
 
 - ☁️ **Cloud:** AWS – EC2, VPC, S3, IAM, EKS
 - 🛠 **IaC & CI/CD:** Terraform, Ansible, GitHub Actions, Jenkins
@@ -22,7 +21,7 @@ I like understanding how systems work and replacing manual steps with automation
 - 📊 **Observability:** Prometheus, Grafana, Loki
 - 🐧 **Systems & Scripting:** Linux, Bash, Python
 
-> "Automate the boring parts, monitor everything else."
+> "Automate with intent. Observe with clarity."
 
 ---
 
@@ -30,7 +29,7 @@ I like understanding how systems work and replacing manual steps with automation
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,kubernetes,githubactions,jenkins,git,linux,bash,python,prometheus,grafana"/>
+<img src="https://skillicons.dev/icons?i=aws,terraform,ansible,docker,kubernetes,githubactions,jenkins,git,linux,bash,python,prometheus,grafana" alt="Tech Stack"/>
 
 </div>
 
@@ -38,20 +37,20 @@ I like understanding how systems work and replacing manual steps with automation
 
 ## 🧭 My Approach
 
-1. 🔁 Automate repetitive tasks and reduce manual overhead.
-2. 🧩 Understand system architecture before making changes.
-3. 📈 Monitor performance before optimizing infrastructure.
-4. 🛠 Learn by building, experimenting, and troubleshooting.
-5. 💬 Document technical discoveries and share what I learn.
+1. 🔁 **Automate:** Convert repetitive operations into consistent, repeatable workflows.
+2. 🧩 **Understand:** Analyze system architecture before introducing change.
+3. 📈 **Measure:** Base infrastructure optimization on monitoring data.
+4. 🛠 **Build:** Validate solutions through hands-on implementation and structured troubleshooting.
+5. 💬 **Document:** Record technical decisions and share practical knowledge.
 
 ---
 
 ## 🌱 Currently
 
-- ☸️ **Kubernetes:** Exploring cluster architecture, workloads, networking, and troubleshooting.
-- 🔄 **GitOps & Helm:** Practicing declarative deployments, Helm chart management, and application delivery using ArgoCD.
-- 🐧 **Linux & Automation:** Strengthening Linux administration, Bash scripting, and infrastructure troubleshooting.
-- 🤖 **AI-Assisted Engineering:** Using AI tools to support technical research, troubleshooting, and development workflows.
+- ☸️ **Kubernetes:** Working on cluster architecture, workloads, networking, and troubleshooting.
+- 🔄 **GitOps & Helm:** Delivering applications through declarative deployments with Helm and ArgoCD.
+- 🐧 **Linux & Automation:** Focusing on Linux administration, Bash automation, and infrastructure troubleshooting.
+- 🤖 **AI-Assisted Engineering:** Applying AI tools to technical research, troubleshooting, and development workflows.
 
 ---
 
