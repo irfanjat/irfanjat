@@ -35,7 +35,7 @@ I'm open to DevOps, Cloud, and Platform Engineering opportunities.
 
 ---
 
-## Featured projects
+<!--## Featured projects
 
 | Project | What it demonstrates | Stack |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ I'm open to DevOps, Cloud, and Platform Engineering opportunities.
 | [terraform-aws-infra](https://github.com/irfanjat/terraform-aws-infra) | Multi-tier AWS environment built from reusable Terraform modules: VPC, subnets, ALB, Auto Scaling, EC2 and RDS | Terraform, AWS, EC2, RDS, ALB |
 | [gitops-cicd-pipeline](https://github.com/irfanjat/gitops-cicd-pipeline) | Code-to-cluster delivery where a Git push drives CI, image publishing and Argo CD reconciliation | GitHub Actions, Argo CD, Kubernetes, Docker |
 | [k8s-observability](https://github.com/irfanjat/k8s-observability) | Kubernetes observability stack with metrics, logs, dashboards and alerting installed through Helm | Prometheus, Grafana, Loki, Helm |
-| [movie-library-devops](https://github.com/irfanjat/movie-library-devops) | Containerized Node.js app with Docker Compose, health checks and a GitHub Actions build/push pipeline | Node.js, Express, EJS, Docker, GitHub Actions |
+| [movie-library-devops](https://github.com/irfanjat/movie-library-devops) | Containerized Node.js app with Docker Compose, health checks and a GitHub Actions build/push pipeline | Node.js, Express, EJS, Docker, GitHub Actions |-->
 
 ---
 
